@@ -22,3 +22,7 @@ Aim to complete as much as you can in **15–20 minutes**.
 
 ### How to Run
 Simply open `index.html` in a browser.
+
+### Notes
+- **You are permitted to use AI tools and internet searches** to assist you. 
+- Focus on delivering working, clean, and accessible code.
